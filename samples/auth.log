@@ -1,0 +1,57 @@
+Dec 18 02:01:00 lab-server sshd[2033]: Failed password for invalid user admin from 203.0.113.45 port 48651 ssh2
+Dec 18 02:01:06 lab-server sshd[9117]: Failed password for invalid user test from 203.0.113.45 port 33863 ssh2
+Dec 18 02:01:12 lab-server sshd[7219]: Failed password for invalid user oracle from 203.0.113.45 port 45474 ssh2
+Dec 18 02:01:18 lab-server sshd[8993]: Failed password for invalid user admin from 203.0.113.45 port 33075 ssh2
+Dec 18 02:01:24 lab-server sshd[7386]: Failed password for root from 203.0.113.45 port 59272 ssh2
+Dec 18 02:01:30 lab-server sshd[1034]: Failed password for invalid user oracle from 203.0.113.45 port 49904 ssh2
+Dec 18 02:01:36 lab-server sshd[5363]: Failed password for invalid user pi from 203.0.113.45 port 44594 ssh2
+Dec 18 02:01:42 lab-server sshd[4748]: Failed password for invalid user pi from 203.0.113.45 port 56274 ssh2
+Dec 18 02:01:48 lab-server sshd[6200]: Failed password for ubuntu from 203.0.113.45 port 33349 ssh2
+Dec 18 02:01:54 lab-server sshd[1416]: Failed password for root from 203.0.113.45 port 30731 ssh2
+Dec 18 02:02:00 lab-server sshd[1150]: Failed password for invalid user pi from 203.0.113.45 port 47741 ssh2
+Dec 18 02:02:06 lab-server sshd[4548]: Failed password for invalid user oracle from 203.0.113.45 port 52494 ssh2
+Dec 18 02:02:12 lab-server sshd[1475]: Failed password for invalid user oracle from 203.0.113.45 port 53784 ssh2
+Dec 18 02:02:18 lab-server sshd[8174]: Failed password for ubuntu from 203.0.113.45 port 37264 ssh2
+Dec 18 02:02:24 lab-server sshd[4818]: Failed password for invalid user oracle from 203.0.113.45 port 48116 ssh2
+Dec 18 02:02:30 lab-server sshd[4584]: Failed password for invalid user test from 203.0.113.45 port 37565 ssh2
+Dec 18 02:02:36 lab-server sshd[1352]: Failed password for invalid user oracle from 203.0.113.45 port 39495 ssh2
+Dec 18 02:02:42 lab-server sshd[2638]: Failed password for invalid user oracle from 203.0.113.45 port 57445 ssh2
+Dec 18 02:02:48 lab-server sshd[5856]: Failed password for invalid user admin from 203.0.113.45 port 50622 ssh2
+Dec 18 02:02:54 lab-server sshd[6450]: Failed password for root from 203.0.113.45 port 54351 ssh2
+Dec 18 02:03:00 lab-server sshd[9205]: Failed password for invalid user pi from 203.0.113.45 port 53304 ssh2
+Dec 18 02:03:06 lab-server sshd[4110]: Failed password for invalid user oracle from 203.0.113.45 port 46636 ssh2
+Dec 18 02:03:12 lab-server sshd[9181]: Failed password for invalid user test from 203.0.113.45 port 39311 ssh2
+Dec 18 02:03:18 lab-server sshd[1565]: Failed password for ubuntu from 203.0.113.45 port 42889 ssh2
+Dec 18 02:03:24 lab-server sshd[7623]: Failed password for invalid user oracle from 203.0.113.45 port 37954 ssh2
+Dec 18 02:03:30 lab-server sshd[3834]: Failed password for invalid user oracle from 203.0.113.45 port 51782 ssh2
+Dec 18 02:03:36 lab-server sshd[7139]: Failed password for invalid user test from 203.0.113.45 port 47983 ssh2
+Dec 18 02:03:42 lab-server sshd[9330]: Failed password for root from 203.0.113.45 port 44383 ssh2
+Dec 18 02:03:48 lab-server sshd[3682]: Failed password for root from 203.0.113.45 port 55508 ssh2
+Dec 18 02:03:54 lab-server sshd[7443]: Failed password for ubuntu from 203.0.113.45 port 57523 ssh2
+Dec 18 02:04:00 lab-server sshd[1484]: Failed password for invalid user test from 203.0.113.45 port 46046 ssh2
+Dec 18 02:04:06 lab-server sshd[6054]: Failed password for invalid user oracle from 203.0.113.45 port 31424 ssh2
+Dec 18 02:04:12 lab-server sshd[7448]: Failed password for invalid user pi from 203.0.113.45 port 57797 ssh2
+Dec 18 02:04:18 lab-server sshd[3762]: Failed password for invalid user pi from 203.0.113.45 port 35582 ssh2
+Dec 18 02:04:24 lab-server sshd[1201]: Failed password for ubuntu from 203.0.113.45 port 37436 ssh2
+Dec 18 02:04:30 lab-server sshd[9983]: Failed password for invalid user admin from 203.0.113.45 port 47682 ssh2
+Dec 18 02:04:36 lab-server sshd[9417]: Failed password for invalid user admin from 203.0.113.45 port 43253 ssh2
+Dec 18 02:04:42 lab-server sshd[6788]: Failed password for invalid user test from 203.0.113.45 port 57769 ssh2
+Dec 18 02:04:48 lab-server sshd[5411]: Failed password for invalid user oracle from 203.0.113.45 port 59810 ssh2
+Dec 18 02:04:54 lab-server sshd[1093]: Failed password for invalid user pi from 203.0.113.45 port 47956 ssh2
+Dec 18 02:10:00 lab-server sshd[9396]: Failed password for ubuntu from 198.51.100.7 port 42572 ssh2
+Dec 18 02:10:15 lab-server sshd[3117]: Failed password for ubuntu from 198.51.100.7 port 56513 ssh2
+Dec 18 02:10:30 lab-server sshd[4366]: Failed password for ubuntu from 198.51.100.7 port 46996 ssh2
+Dec 18 02:10:45 lab-server sshd[1919]: Failed password for ubuntu from 198.51.100.7 port 43962 ssh2
+Dec 18 02:11:00 lab-server sshd[6975]: Failed password for ubuntu from 198.51.100.7 port 45764 ssh2
+Dec 18 02:11:15 lab-server sshd[4274]: Failed password for ubuntu from 198.51.100.7 port 48677 ssh2
+Dec 18 02:11:30 lab-server sshd[7773]: Failed password for ubuntu from 198.51.100.7 port 46538 ssh2
+Dec 18 02:11:45 lab-server sshd[6845]: Failed password for ubuntu from 198.51.100.7 port 45890 ssh2
+Dec 18 02:12:00 lab-server sshd[6670]: Failed password for ubuntu from 198.51.100.7 port 43579 ssh2
+Dec 18 02:12:15 lab-server sshd[9822]: Failed password for ubuntu from 198.51.100.7 port 30051 ssh2
+Dec 18 02:12:30 lab-server sshd[6425]: Failed password for ubuntu from 198.51.100.7 port 47698 ssh2
+Dec 18 02:12:45 lab-server sshd[1458]: Failed password for ubuntu from 198.51.100.7 port 45012 ssh2
+Dec 18 02:14:30 lab-server sshd[4761]: Accepted password for ubuntu from 198.51.100.7 port 51515 ssh2
+Dec 18 02:20:00 lab-server sshd[3903]: Failed password for chaitanya from 192.0.2.10 port 40000 ssh2
+Dec 18 02:35:00 lab-server sshd[3961]: Failed password for chaitanya from 192.0.2.10 port 40000 ssh2
+Dec 18 02:50:00 lab-server sshd[2500]: Failed password for chaitanya from 192.0.2.10 port 40000 ssh2
+Dec 18 02:51:00 lab-server sshd[5182]: Accepted publickey for chaitanya from 192.0.2.10 port 40001 ssh2
